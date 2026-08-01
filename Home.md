@@ -35,3 +35,12 @@ Hvilken funksjonaliteter skal petter-os inkludere.
 ## 1.6 Kvartalsrapport
 
 ## 1.7 Årsrapport
+
+## 1.8 Aksje- og selskapsanalyse
+* Legge egen investeringsstrategi på børs 
+  * Starte med Norske selskaper.
+* Gjennomgå fundamentale analyser av norske selskaper. Lese årsrapporter, tyde nøkkeltall, bygge analysemal
+
+## 1.9 Privatøkonomi og skatt 
+Et prosjekt med oversikt over holdingstruktur, fritaksmetoden-notater, utbyttestrategi og årshjul for frister (skattemelding, aksjonærregisteroppgave, Altinn-greier). Holde styr på PBA Kapital og Kapelvo. 
+
