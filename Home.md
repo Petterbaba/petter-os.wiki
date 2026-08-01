@@ -31,6 +31,7 @@ Hvilken funksjonaliteter skal petter-os inkludere.
 
 ## 1.5 Kalendere 
 * Sammenkoble privat og business kalender slik at dashbordet alltid er "base of operations"
+  * Goal-revision 01/06 hvert år
 
 ## 1.6 Kvartalsrapport
 
