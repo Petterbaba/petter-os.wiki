@@ -21,13 +21,17 @@ Hvilken funksjonaliteter skal petter-os inkludere.
 
 
 ## 1.2 Tracking av mat 
-
+* 
 
 ## 1.3 Investeringer
-
+* 
 
 ## 1.4 Journaling
-
+* 
 
 ## 1.5 Kalendere 
 * Sammenkoble privat og business kalender slik at dashbordet alltid er "base of operations"
+
+## 1.6 Kvartalsrapport
+
+## 1.7 Årsrapport
