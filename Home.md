@@ -44,3 +44,4 @@ Hvilken funksjonaliteter skal petter-os inkludere.
 ## 1.9 Privatøkonomi og skatt 
 Et prosjekt med oversikt over holdingstruktur, fritaksmetoden-notater, utbyttestrategi og årshjul for frister (skattemelding, aksjonærregisteroppgave, Altinn-greier). Holde styr på PBA Kapital og Kapelvo. 
 
+## 1.10 Rating av restauranter
