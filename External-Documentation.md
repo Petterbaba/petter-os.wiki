@@ -1,2 +1,2 @@
-Nordnet docs: https://www.nordnet.no/externalapi/docs/getting_started
-Apple Health (HealthKit): https://developer.apple.com/documentation/healthkit
+* Nordnet docs: https://www.nordnet.no/externalapi/docs/getting_started
+* Apple Health (HealthKit): https://developer.apple.com/documentation/healthkit
