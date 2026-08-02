@@ -125,3 +125,14 @@ Et system som automatisk
 * Foreslår mat (måltider og næringsstoffer) baert på mål 
 * Gir økonomiske innsikter - diverse statistikker: ved denne spareraten vil du ha x innen y år. 
 * Foreslår mål basert på historikk (nye mål eller oppdatere hårete mål ved mye/lite trening etc). 
+
+## 1.21 Momory Bank 
+Memorybank er strukturerte datapunkter som kan brukes i dashboards, grafer, årsrapporter og analyser. 
+Objektive datapunkter om livet mitt: 
+* Reiser
+* bøker lest
+* filmer sett
+* viktige hendelser
+* highligts
+* milepæler
+* achievements
