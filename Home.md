@@ -57,6 +57,7 @@ Hvilken funksjonaliteter skal petter-os inkludere.
 
 ## 1.5 Kalendere 
 * Sammenkoble privat og business kalender slik at dashbordet alltid er "base of operations"
+* Når Liverpool spiller fotballkamper
 
 ## 1.6 Kvartalsrapport
 
