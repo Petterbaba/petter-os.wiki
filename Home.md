@@ -6,6 +6,7 @@ Hvilken funksjonaliteter skal petter-os inkludere.
 ## 1.1 Trening/velvære data
 
 <details>
+
 <summary>Relevante datapunkter: </summary>
 
 * Sleepscore (fra apple health)
@@ -19,7 +20,10 @@ Hvilken funksjonaliteter skal petter-os inkludere.
 * Skritt
 * Vekt
 * Styrke PR
-  * Kalkulere 
+  * Kalkulere basert på reps. For eksempel: 5RM = 80% 1RM
+* Treningsfrekvens mot plan
+* Kalorier brent (move circle Apple health)
+* Recovery score
 
 </details>
 
@@ -99,3 +103,25 @@ Hvilken funksjonaliteter skal petter-os inkludere.
 
 ## 1.17 Anomaly detection
 * For eksempel: 20% mindre søvn siste ukene, trent mindre enn vanlig, lest mindre bøker etc. 
+
+## 1.18 🥇 "Petter-Score"
+En samlet score som kombinerer: 
+* Helse
+* Produktivitet
+* Økonomi 
+* Relasjoner
+* Velvære 
+
+## 1.19 Life operating rythm 
+Et system som automatisk
+* Genererer weekly/monthly/quarterly/yearly review-spørsmål
+* Foreslår nye vaner
+* Evaluerer gamle vaner
+* Oppdaterer mål basert på data
+* Gir tilbakemelding på hvordan man ligger an ift målene man har satt
+
+## 1.20 Petter-GPT
+* Analyserer treningsdata
+* Foreslår mat (måltider og næringsstoffer) baert på mål 
+* Gir økonomiske innsikter - diverse statistikker: ved denne spareraten vil du ha x innen y år. 
+* Foreslår mål basert på historikk (nye mål eller oppdatere hårete mål ved mye/lite trening etc). 
