@@ -3,16 +3,33 @@ Welcome to the petter-os wiki!
 # 1 Features/functionalities
 Hvilken funksjonaliteter skal petter-os inkludere. 
 
+## 1.1 Trening/velvære data
 
-## 1.1 Treningsdata
+<details>
+<summary>Relevante datapunkter: </summary>
+
+* Sleepscore (fra apple health)
+  * Varighet, og kvalitet ++
+* Blodtrykk
+* HRV (Heart rate variability)
+* Resting heart rate
+* Mood tracking (1-5)
+* Stress score
+* Kognitiv kapasitet (subjektiv: klarhet, fokus, drive, etc). 
+* Skritt
+* Vekt
+* Styrke PR
+  * Kalkulere 
+
+</details>
 
 ### 1.1.1 Treningsapp
 * Tilgjengelig gjennom appstore slik at man kan loggføre på telefon
 * Forsikre seg om at ut data blir på en måte som kan sammenlignes med Apple health:
   * En styrkeøkt i petter-os må registreres som en styrkeøkt i Apple health og viceverca?
 
-### 1.1.2 Consistency-calendar
-* Tilgjengelig i dashbordet slik at man kan se hvordan hvorvidt konsistent man har vært ift. planen sin
+### 1.1.2 Personlig PT
+* Hver 2. måned skriver AI et nytt treningsprogram
 
 ### 1.1.3 Matplanlegger
 * Planlegge kcal, protein basert på treningsmål
@@ -21,7 +38,12 @@ Hvilken funksjonaliteter skal petter-os inkludere.
 
 
 ## 1.2 Tracking av mat 
-* 
+
+### 1.2.1 Matplanlegger
+* Planlegge kcal + protein basert på treningsmål 
+* Foreslå middager
+  * Mulig å gjøre bestillinger dersom vi får en fungerende Oda-integrasjon. 
+
 
 ## 1.3 Investeringer
 * 
@@ -42,7 +64,13 @@ Hvilken funksjonaliteter skal petter-os inkludere.
 * Gjennomgå fundamentale analyser av norske selskaper. Lese årsrapporter, tyde nøkkeltall, bygge analysemal
 
 ## 1.9 Privatøkonomi og skatt 
-Et prosjekt med oversikt over holdingstruktur, fritaksmetoden-notater, utbyttestrategi og årshjul for frister (skattemelding, aksjonærregisteroppgave, Altinn-greier). Holde styr på PBA Kapital og Kapelvo. 
+* Et prosjekt med oversikt over holdingstruktur, fritaksmetoden-notater, utbyttestrategi og årshjul for frister (skattemelding, aksjonærregisteroppgave, Altinn-greier). Holde styr på PBA Kapital og Kapelvo. 
+* Cashflow-tracking
+* Sparerate
+* Formue
+* Holdings-strukturkart
+* Skattefrister + automatiske påminnelser
+* Svenario-simulator: Hva skjer dersom man endrer sparerate, utbytte etc. 
 
 ## 1.10 Rating av restauranter
 
@@ -50,3 +78,24 @@ Et prosjekt med oversikt over holdingstruktur, fritaksmetoden-notater, utbyttest
 
 ## 1.12 Goal revision
 * 01/06 every year
+
+## 1.13 Consistency-calendar
+* Tilgjengelig i dashbordet slik at man kan se hvordan hvorvidt konsistent man har vært ift. planen sin
+
+## 1.14 Realtion-os
+* People CRM: Notater om mennesker jeg bryr meg om
+  * Bursdager og andre viktige datoer 
+  * Friendship health score (basert på kontaktfrekvens)
+
+## 1.15 Personlig strategi-modul
+* Årlige mål 
+* Kvartalsvise OKR
+* Monthly review
+* Goal revision 
+* Life domains score: helse, jobb, relasjoner, økonomi, læring, krativitet
+
+## 1.16 Korrelasjons-motor (Automatisk)
+* Eksempel: Hvilepuls/HRV korrelerer med treningskonsistens 
+
+## 1.17 Anomaly detection
+* For eksempel: 20% mindre søvn siste ukene, trent mindre enn vanlig, lest mindre bøker etc. 
