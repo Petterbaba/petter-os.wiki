@@ -137,3 +137,55 @@ Objektive datapunkter om livet mitt:
 * highligts
 * milepæler
 * achievements
+### 1.22 Reise-modul utvidet 
+* Ikke bare "reiser" i Memory Bank: kart over besøkte land/byer, kostnad per tur, rating. Kobles til årsrapport.
+
+# Kladd
+
+<details>
+
+<summary>Ytterligere kommentarer Claude: </summary>
+
+Data & infrastruktur (fundamentet)
+
+Data lineage / kildeprioritering - Når Apple Health, treningsapp og manuell logging overlapper: hvilken kilde vinner? Trenger en "golden record"-regel per datapunkt. Du kjenner problemet fra Fabric.
+Ukesbatch-import med validering - Anomalisjekk på inndata (vekt 8,2 kg = feilregistrering, ikke anomali).
+Eksport/backup-strategi - Alt i åpne formater (parquet/csv). Om 10 år vil du ha dataene, ikke appen.
+
+Helse & trening
+
+Deload/overtrenings-varsling - Kombiner HRV-trend + søvn + treningsvolum → "ta en rolig uke"-signal. Mer verdifullt enn ren korrelasjon.
+Skadelogg - Skader/smerter med kroppsdel og varighet. Korrelér mot volum og øvelsesvalg over tid.
+Blodprøve-tracking - Årlige markører (ferritin, D-vitamin, lipider, testosteron). Lav frekvens, høy verdi i årsrapporten.
+Alkohol/koffein-logg - Sannsynligvis din største søvn-confounder. Uten den blir korrelasjonsmotoren misvisende.
+
+Økonomi
+
+Netto formue-snapshot månedlig - Automatisk fra bank-API (Neonomics/Tink har norske integrasjoner), Nordnet-eksport og boligverdi (Eiendomsverdi-estimat).
+FIRE/frihetsgrad-måler - "X måneder runway ved null inntekt" og "Y % av utgifter dekket av passiv inntekt". Mer motiverende enn ren sparerate.
+Abonnements-audit - Årlig gjennomgang av faste trekk, flagg de du ikke har brukt.
+Kapelvo-modul - Timer investert vs. inntekt, slik at sidegeskjeften får egen P&L i årsrapporten.
+
+Livsdata
+
+Bil-modul (MG S5) - Ladekostnad per kWh/økt, kr/mil, verditap. Offentlig lading i Oslo har stor prisvarians - god kandidat for optimalisering.
+Hunde-modul - Veterinær, vekt, kostnad. Også: turer med hund = skritt-confounder verdt å tagge.
+Reise-modul utvidet - Ikke bare "reiser" i Memory Bank: kart over besøkte land/byer, kostnad per tur, rating. Kobles til årsrapport.
+Foto-highlights - Månedens 5 bilder inn i kvartals-/årsrapport. Gjør rapportene noe du faktisk gleder deg til.
+
+System & intelligens
+
+Decision log - Store beslutninger med begrunnelse og forventet utfall → gjennomgang etter 6/12 mnd. Kalibrerer dømmekraften din over tid.
+Ukentlig briefing (søndag kveld) - Push-notat: forrige ukes score, denne ukens kalender, 3 fokuspunkter. Petter-GPT som avsender.
+"Petter-Score" med konfidensintervall - Vis usikkerhet når datadekning er lav, ellers blir scoren støy du slutter å stole på.
+Streak-forsikring - Habittracker med 1-2 "jokere" per måned. Forskningen er klar på at all-or-nothing-streaks dør ved første miss.
+Time-tracking light - Grov kategorisering av tid (jobb/Kapelvo/trening/sosialt/skjerm) via kalender + Screen Time API. Uten den mangler Petter-Score produktivitets-benet reell data.
+
+Relation-OS-utvidelser
+
+"Reach out"-kø - Ukentlig forslag: "Du har ikke snakket med X på 6 uker". Friendship health score uten handling er bare dårlig samvittighet i tallform.
+Gavelogg - Hva du ga hvem, ideer fanget gjennom året.
+
+Ett arkitektur-råd: Bygg Memory Bank og datamodellen først, dashboards sist. Alt i 1.16-1.20 (korrelasjoner, anomalier, Petter-GPT) er bare spørringer på toppen av en god stjerneskjema - du vet dette bedre enn de fleste. Fakta-tabeller per domene, felles datodimensjon, og du har gjenbrukt halve Fabric-kompetansen din gratis.
+
+</details>
