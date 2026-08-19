@@ -140,6 +140,11 @@ Objektive datapunkter om livet mitt:
 ### 1.22 Reise-modul utvidet 
 * Ikke bare "reiser" i Memory Bank: kart over besøkte land/byer, kostnad per tur, rating. Kobles til årsrapport.
 
+## 1.23 Weather API
+* Koble på værdata til: 
+  * Journal
+  * Reise
+
 # Kladd
 
 <details>
